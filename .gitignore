@@ -1,0 +1,37 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs
+*.log
+*.err.log
+
+# Datasets and generated training artifacts
+dataset/
+data_augmented/
+outputs/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Notebook checkpoints and OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Generated code bundle
+ORAL_CANCER_GAN_COMPLETE_CODE.txt
